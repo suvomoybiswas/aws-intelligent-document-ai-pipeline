@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.ipynb_checkpoints
+.env
+.aws/
+*.mp3
+*.json
